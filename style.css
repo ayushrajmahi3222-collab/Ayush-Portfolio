@@ -1658,3 +1658,105 @@ footer {
     }
 
 }
+
+
+/* CV Download Button */
+.cv-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    border: 1px solid rgba(87, 220, 235, 0.5);
+    background: transparent;
+    color: #eaf7ff;
+}
+
+.cv-btn:hover {
+    background: #57dceb;
+    color: #061018;
+    transform: translateY(-3px);
+}
+
+/* Soft Skills */
+.soft-skills-box {
+    margin-top: 40px;
+    padding: 30px;
+    border: 1px solid rgba(87, 220, 235, 0.25);
+    border-radius: 15px;
+    background: rgba(10, 20, 30, 0.6);
+}
+
+.soft-skills-box h3 {
+    color: #57dceb;
+    margin-bottom: 20px;
+}
+
+.soft-skills-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.soft-skill {
+    padding: 15px 18px;
+    border: 1px solid rgba(87, 220, 235, 0.2);
+    border-radius: 10px;
+    color: #d8e5eb;
+    background: rgba(255, 255, 255, 0.03);
+    transition: 0.3s;
+}
+
+.soft-skill:hover {
+    border-color: #57dceb;
+    transform: translateY(-3px);
+}
+
+@media (max-width: 550px) {
+    .soft-skills-list {
+        grid-template-columns: 1fr;
+    }
+}
+/* =========================
+   SOFT SKILLS
+========================= */
+
+.soft-skills-box {
+    margin-top: 40px;
+    padding: 30px;
+    border: 1px solid rgba(87, 220, 235, 0.25);
+    border-radius: 15px;
+    background: rgba(10, 20, 30, 0.6);
+}
+
+.soft-skills-box h3 {
+    color: #57dceb;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.soft-skills-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.soft-skill {
+    padding: 15px 18px;
+    border: 1px solid rgba(87, 220, 235, 0.2);
+    border-radius: 10px;
+    color: #d8e5eb;
+    background: rgba(255, 255, 255, 0.03);
+    transition: 0.3s ease;
+}
+
+.soft-skill:hover {
+    border-color: #57dceb;
+    transform: translateY(-3px);
+}
+
+/* Mobile */
+@media (max-width: 550px) {
+    .soft-skills-list {
+        grid-template-columns: 1fr;
+    }
+}
